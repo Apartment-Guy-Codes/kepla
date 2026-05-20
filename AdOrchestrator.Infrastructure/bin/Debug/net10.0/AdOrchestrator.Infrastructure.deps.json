@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AdOrchestrator.Infrastructure/1.0.0": {
+        "dependencies": {
+          "AdOrchestrator.Core": "1.0.0"
+        },
+        "runtime": {
+          "AdOrchestrator.Infrastructure.dll": {}
+        }
+      },
+      "AdOrchestrator.Core/1.0.0": {
+        "runtime": {
+          "AdOrchestrator.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AdOrchestrator.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AdOrchestrator.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AdOrchestrator.Api/AdOrchestrator.Api.csproj" />
+  <Project Path="AdOrchestrator.Core/AdOrchestrator.Core.csproj" />
+  <Project Path="AdOrchestrator.Infrastructure/AdOrchestrator.Infrastructure.csproj" />
+</Solution>
